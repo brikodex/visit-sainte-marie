@@ -1,0 +1,12 @@
+[
+ {"url":"https://saintemarie-tourisme.com/","kind":"homepage","status":"analyzed","pagesFoundInNavigation":29,"notes":"Cartographie du menu. Rubriques OTSM, découverte, séjour, sites et prestataires relevées."},
+ {"url":"https://saintemarie-tourisme.com/ou-dormir/","kind":"accommodation-category","status":"analyzed","notes":"Inventaire de 26 fiches visibles dans la page de catégorie; chaque fiche individuelle reste à explorer."},
+ {"url":"https://saintemarie-tourisme.com/page-ou-manger/","kind":"restaurant-category","status":"analyzed","notes":"Inventaire de 7 fiches visibles dans la page de catégorie; chaque fiche individuelle reste à explorer."},
+ {"url":"https://saintemarie-tourisme.com/sites-touristiques/","kind":"places-category","status":"analyzed","notes":"Page de catégorie ouverte. Extraction détaillée des fiches individuelles à poursuivre."},
+ {"url":"https://saintemarie-tourisme.com/circuit-pirate-island/","kind":"circuits-category","status":"analyzed","notes":"Page ouverte; les détails du circuit nécessitent une extraction approfondie."},
+ {"url":"https://saintemarie-tourisme.com/prestataire-specialise/","kind":"providers-category","status":"analyzed","notes":"Page ouverte; inventaire détaillé restant à faire."},
+ {"url":"https://saintemarie-tourisme.com/nos-guides/","kind":"guides-category","status":"analyzed","notes":"Page ouverte; fiches individuelles restant à traiter."},
+ {"url":"https://saintemarie-tourisme.com/infos-pratiques/","kind":"practical-information","status":"analyzed","notes":"Page ouverte. Données à extraire et faire vérifier."},
+ {"url":"https://saintemarie-tourisme.com/geographie/","kind":"editorial","status":"analyzed","notes":"Page ouverte; contenu éditorial à intégrer après extraction complète."},
+ {"url":"https://saintemarie-tourisme.com/gastronomie/","kind":"editorial","status":"analyzed","notes":"Page ouverte; contenu éditorial à intégrer après extraction complète."}
+]

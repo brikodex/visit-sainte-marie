@@ -1,0 +1,16 @@
+import data from '@/data/catalog.json';
+
+export type Locale = 'fr' | 'en';
+export type Entry = (typeof data)[number];
+export const entries = data as Entry[];
+export const kinds = ['place', 'experience', 'accommodation', 'restaurant', 'provider'] as const;
+export function localized(value: { fr: string; en: string }, locale: Locale) {
+  return locale === 'en' && value.en ? value.en : value.fr;
+}
+export function kindName(type: string, locale: Locale) {
+  const fr: Record<string, string> = { place: 'Lieu à découvrir', experience: 'Expérience', accommodation: 'Hébergement', restaurant: 'Restaurant', provider: 'Prestataire' };
+  const en: Record<string, string> = { place: 'Place to discover', experience: 'Experience', accommodation: 'Stay', restaurant: 'Restaurant', provider: 'Local expert' };
+  return (locale === 'fr' ? fr : en)[type] || type;
+}
+export function publicEntries() { return entries.filter(item => item.status === 'published' || item.status === 'to_review'); }
+export function imageFor(entry: Entry) { return (entry.media as { cover?: string }).cover || null; }

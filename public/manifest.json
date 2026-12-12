@@ -1,0 +1,9 @@
+{
+  "name": "Visit Sainte-Marie",
+  "short_name": "Sainte-Marie",
+  "description": "Guide touristique de l'île Sainte-Marie, Madagascar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f2ec",
+  "theme_color": "#123f3a"
+}

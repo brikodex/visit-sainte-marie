@@ -1,0 +1,167 @@
+[
+  {
+    "id": "nosy-nanto",
+    "slug": "nosy-nanto",
+    "type": "place",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Île aux Nattes",
+      "en": "Nosy Nanto (Île aux Nattes)"
+    },
+    "description": {
+      "fr": "Un endroit paradisiaque également appelé Nosy Nanto.",
+      "en": "A paradise-like place also known as Nosy Nanto."
+    },
+    "category": "nature",
+    "tags": [
+      "île",
+      "nature"
+    ],
+    "location": {
+      "zone": "Sud de Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "baie-ampanihy",
+    "slug": "baie-ampanihy",
+    "type": "place",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Baie d’Ampanihy",
+      "en": "Ampanihy Bay"
+    },
+    "description": {
+      "fr": "La baie d'Ampanihy, située sur l'île de Sainte-Marie, est renommée pour sa beauté naturelle et ses eaux cristallines.",
+      "en": "Ampanihy Bay on Sainte-Marie is known for its natural beauty and clear waters."
+    },
+    "category": "nature",
+    "tags": [
+      "baie",
+      "nature"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "piscines-naturelles",
+    "slug": "piscines-naturelles",
+    "type": "place",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Piscines naturelles",
+      "en": "Natural Pools"
+    },
+    "description": {
+      "fr": "Des eaux claires entourées de végétation luxuriante, pour une baignade singulière.",
+      "en": "Clear waters surrounded by lush vegetation offer a distinctive swimming spot."
+    },
+    "category": "nature",
+    "tags": [
+      "nature",
+      "baignade"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  }
+]

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "nosy-nanto",
+    "slug": "nosy-nanto",
+    "type": "place",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Île aux Nattes",
+      "en": "Nosy Nanto (Île aux Nattes)"
+    },
+    "description": {
+      "fr": "Un endroit paradisiaque également appelé Nosy Nanto.",
+      "en": "A paradise-like place also known as Nosy Nanto."
+    },
+    "category": "nature",
+    "tags": [
+      "île",
+      "nature"
+    ],
+    "location": {
+      "zone": "Sud de Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "baie-ampanihy",
+    "slug": "baie-ampanihy",
+    "type": "place",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Baie d’Ampanihy",
+      "en": "Ampanihy Bay"
+    },
+    "description": {
+      "fr": "La baie d'Ampanihy, située sur l'île de Sainte-Marie, est renommée pour sa beauté naturelle et ses eaux cristallines.",
+      "en": "Ampanihy Bay on Sainte-Marie is known for its natural beauty and clear waters."
+    },
+    "category": "nature",
+    "tags": [
+      "baie",
+      "nature"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "piscines-naturelles",
+    "slug": "piscines-naturelles",
+    "type": "place",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Piscines naturelles",
+      "en": "Natural Pools"
+    },
+    "description": {
+      "fr": "Des eaux claires entourées de végétation luxuriante, pour une baignade singulière.",
+      "en": "Clear waters surrounded by lush vegetation offer a distinctive swimming spot."
+    },
+    "category": "nature",
+    "tags": [
+      "nature",
+      "baignade"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "amora",
+    "slug": "amora",
+    "type": "accommodation",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "AMORA",
+      "en": "AMORA"
+    },
+    "description": {
+      "fr": "Votre chambre tout confort en plein centre-ville.",
+      "en": "Comfortable rooms in the town centre."
+    },
+    "category": "hotel",
+    "tags": [
+      "hébergement"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "analatsara",
+    "slug": "analatsara",
+    "type": "accommodation",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "ANALATSARA",
+      "en": "ANALATSARA"
+    },
+    "description": {
+      "fr": "Votre ecolodge inspiré de la nature environnante.",
+      "en": "An ecolodge inspired by the surrounding nature."
+    },
+    "category": "lodge",
+    "tags": [
+      "hébergement",
+      "nature"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "aurora-lodge",
+    "slug": "aurora-lodge",
+    "type": "accommodation",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "Aurora Lodge",
+      "en": "Aurora Lodge"
+    },
+    "description": {
+      "fr": "Naviguer dans la quiétude des vagues, là où le sable caresse nos pieds et où le souffle du vent apaise nos pensées.",
+      "en": "Where gentle waves, soft sand and sea breezes create a sense of calm."
+    },
+    "category": "lodge",
+    "tags": [
+      "hébergement"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "chez-odon",
+    "slug": "chez-odon",
+    "type": "restaurant",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "Chez Odon",
+      "en": "Chez Odon"
+    },
+    "description": {
+      "fr": "Du côté du Lounkitsy, vous trouverez de fabuleux endroits qui promettent des moments uniques tant chez votre hôte qu’aux alentours.",
+      "en": "Around Lounkitsy, discover places for memorable moments with your host and in the surrounding area."
+    },
+    "category": "restaurant",
+    "tags": [
+      "restauration"
+    ],
+    "location": {
+      "zone": "Lounkitsy",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/page-ou-manger/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "mangrove-gourmande",
+    "slug": "mangrove-gourmande",
+    "type": "restaurant",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Mangrove Gourmande",
+      "en": "Mangrove Gourmande"
+    },
+    "description": {
+      "fr": "Son restaurant est présenté par l’OTSM comme une adresse incontournable de l’est de l’île.",
+      "en": "The tourism office describes its restaurant as a notable address on the island’s east coast."
+    },
+    "category": "restaurant",
+    "tags": [
+      "restauration"
+    ],
+    "location": {
+      "zone": "Est de Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/page-ou-manger/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  }
+]
