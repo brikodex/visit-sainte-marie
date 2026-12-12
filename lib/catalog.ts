@@ -1,4 +1,4 @@
-import data from '@/data/catalog.json';
+import data from '../data/catalog.json';
 
 export type Locale = 'fr' | 'en';
 export type Entry = (typeof data)[number];
