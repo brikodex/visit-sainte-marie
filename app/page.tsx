@@ -1,2 +1,2 @@
-import { Home } from '@/components/guide';
+import { Home } from '../components/guide';
 export default function Page() { return <Home/>; }

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { RouteAnnouncer } from '@/components/route-announcer';
+import { RouteAnnouncer } from '../components/route-announcer';
 import './globals.css';
 
 export const metadata: Metadata = {
