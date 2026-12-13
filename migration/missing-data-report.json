@@ -1,1 +1,16 @@
-{"status":"incomplete","knownGaps":["Accommodation and restaurant individual detail pages not yet crawled","Contact details, addresses, coordinates and opening times not yet verified","Image inventory and rights clearance not yet complete","English translations are editorial drafts and require OTSM review"],"imageRights":{"unknown":8,"authorized":0,"permission_required":0,"not_authorized":0}}
+{
+  "status": "incomplete",
+  "knownGaps": [
+    "Most accommodation and restaurant individual detail pages have not yet been crawled",
+    "Contact details, addresses, coordinates and opening times not yet verified",
+    "Image inventory and rights clearance not yet complete",
+    "English translations are editorial drafts and require OTSM review",
+    "Nine OTSM image URLs are now referenced for the preview; files are still hosted by the source site and photo permissions/credits are not confirmed."
+  ],
+  "imageRights": {
+    "unknown": 9,
+    "authorized": 0,
+    "permission_required": 0,
+    "not_authorized": 0
+  }
+}

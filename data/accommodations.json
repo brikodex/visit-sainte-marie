@@ -1,5 +1,168 @@
 [
-  {"id":"amora","slug":"amora","type":"accommodation","status":"to_review","featured":false,"name":{"fr":"AMORA","en":"AMORA"},"description":{"fr":"Votre chambre tout confort en plein centre-ville.","en":"Comfortable rooms in the town centre."},"category":"hotel","tags":["hébergement"],"location":{"zone":"Sainte-Marie","address":"","latitude":null,"longitude":null},"contact":{"phone":"","whatsapp":"","email":"","website":"","facebook":"","instagram":""},"media":{"cover":"","gallery":[]},"information":{"services":[],"openingHours":null,"priceRange":null},"source":{"website":"saintemarie-tourisme.com","sourceUrl":"https://saintemarie-tourisme.com/ou-dormir/","collectedAt":"2026-12-12","originalContentPreserved":true},"verification":{"status":"to_review","lastVerifiedAt":null,"verifiedBy":"","imageRightsStatus":"unknown"}},
-  {"id":"analatsara","slug":"analatsara","type":"accommodation","status":"to_review","featured":false,"name":{"fr":"ANALATSARA","en":"ANALATSARA"},"description":{"fr":"Votre ecolodge inspiré de la nature environnante.","en":"An ecolodge inspired by the surrounding nature."},"category":"lodge","tags":["hébergement","nature"],"location":{"zone":"Sainte-Marie","address":"","latitude":null,"longitude":null},"contact":{"phone":"","whatsapp":"","email":"","website":"","facebook":"","instagram":""},"media":{"cover":"","gallery":[]},"information":{"services":[],"openingHours":null,"priceRange":null},"source":{"website":"saintemarie-tourisme.com","sourceUrl":"https://saintemarie-tourisme.com/ou-dormir/","collectedAt":"2026-12-12","originalContentPreserved":true},"verification":{"status":"to_review","lastVerifiedAt":null,"verifiedBy":"","imageRightsStatus":"unknown"}},
-  {"id":"aurora-lodge","slug":"aurora-lodge","type":"accommodation","status":"to_review","featured":false,"name":{"fr":"Aurora Lodge","en":"Aurora Lodge"},"description":{"fr":"Naviguer dans la quiétude des vagues, là où le sable caresse nos pieds et où le souffle du vent apaise nos pensées.","en":"Where gentle waves, soft sand and sea breezes create a sense of calm."},"category":"lodge","tags":["hébergement"],"location":{"zone":"Sainte-Marie","address":"","latitude":null,"longitude":null},"contact":{"phone":"","whatsapp":"","email":"","website":"","facebook":"","instagram":""},"media":{"cover":"","gallery":[]},"information":{"services":[],"openingHours":null,"priceRange":null},"source":{"website":"saintemarie-tourisme.com","sourceUrl":"https://saintemarie-tourisme.com/ou-dormir/","collectedAt":"2026-12-12","originalContentPreserved":true},"verification":{"status":"to_review","lastVerifiedAt":null,"verifiedBy":"","imageRightsStatus":"unknown"}}
+  {
+    "id": "amora",
+    "slug": "amora",
+    "type": "accommodation",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "AMORA",
+      "en": "AMORA"
+    },
+    "description": {
+      "fr": "Votre chambre tout confort en plein centre-ville.",
+      "en": "Comfortable rooms in the town centre."
+    },
+    "category": "hotel",
+    "tags": [
+      "hébergement"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/AMORA02.jpg",
+      "gallery": [],
+      "credit": "Photo source: OTSM; photographer and reuse permission pending",
+      "alt": "AMORA",
+      "sourceUrl": "https://saintemarie-tourisme.com/adherent/amora/"
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "analatsara",
+    "slug": "analatsara",
+    "type": "accommodation",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "ANALATSARA",
+      "en": "ANALATSARA"
+    },
+    "description": {
+      "fr": "Votre ecolodge inspiré de la nature environnante.",
+      "en": "An ecolodge inspired by the surrounding nature."
+    },
+    "category": "lodge",
+    "tags": [
+      "hébergement",
+      "nature"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "aurora-lodge",
+    "slug": "aurora-lodge",
+    "type": "accommodation",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "Aurora Lodge",
+      "en": "Aurora Lodge"
+    },
+    "description": {
+      "fr": "Naviguer dans la quiétude des vagues, là où le sable caresse nos pieds et où le souffle du vent apaise nos pensées.",
+      "en": "Where gentle waves, soft sand and sea breezes create a sense of calm."
+    },
+    "category": "lodge",
+    "tags": [
+      "hébergement"
+    ],
+    "location": {
+      "zone": "Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "",
+      "gallery": []
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  }
 ]

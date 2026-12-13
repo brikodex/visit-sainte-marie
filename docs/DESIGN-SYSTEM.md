@@ -16,4 +16,4 @@ En-tête fixe, fiche-listing asymétrique, barre de recherche, bannière éditor
 
 ## Imagerie
 
-Les images distante de démonstration ne sont pas garanties comme photographies de l'île. Elles ne valent pas validation de provenance. Utiliser des images locales autorisées et fournir un crédit photographique avant publication; catalogue actuellement sans images approuvées.
+Le hero automatique et les fiches illustrées utilisent des photographies réellement publiées sur les pages OTSM associées aux lieux, baleines, hébergements et restaurants. Le fichier `migration/source-images.json` donne les URLs et pages sources. Les images sont encore chargées depuis le site source; les droits et crédits photographiques sont inconnus. Les obtenir et les installer localement après accord avant une mise en production.

@@ -1,1 +1,22 @@
-[{"id":"nosy-nanto","source":"https://saintemarie-tourisme.com/","imageRightsStatus":"unknown"},{"id":"baie-ampanihy","source":"https://saintemarie-tourisme.com/","imageRightsStatus":"unknown"},{"id":"piscines-naturelles","source":"https://saintemarie-tourisme.com/","imageRightsStatus":"unknown"}]
+[
+  {
+    "id": "nosy-nanto",
+    "source": "https://saintemarie-tourisme.com/",
+    "imageRightsStatus": "unknown"
+  },
+  {
+    "id": "baie-ampanihy",
+    "source": "https://saintemarie-tourisme.com/",
+    "imageRightsStatus": "unknown"
+  },
+  {
+    "id": "piscines-naturelles",
+    "source": "https://saintemarie-tourisme.com/",
+    "imageRightsStatus": "unknown"
+  },
+  {
+    "id": "cimetiere-saint-pierre",
+    "source": "https://saintemarie-tourisme.com/sites-touristiques/",
+    "imageRightsStatus": "unknown"
+  }
+]

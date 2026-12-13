@@ -33,8 +33,11 @@
       "instagram": ""
     },
     "media": {
-      "cover": "",
-      "gallery": []
+      "cover": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/OTSM-HEADBANNER-slide-5.jpg",
+      "gallery": [],
+      "credit": "Photo source: OTSM; photographer and reuse permission pending",
+      "alt": "Île aux Nattes",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/"
     },
     "information": {
       "services": [],
@@ -88,8 +91,11 @@
       "instagram": ""
     },
     "media": {
-      "cover": "",
-      "gallery": []
+      "cover": "https://saintemarie-tourisme.com/wp-content/uploads/2024/05/PXL_20240208_112818016.MP_-scaled.jpg",
+      "gallery": [],
+      "credit": "Photo source: OTSM; photographer and reuse permission pending",
+      "alt": "Baie d’Ampanihy",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/"
     },
     "information": {
       "services": [],
@@ -155,6 +161,64 @@
       "website": "saintemarie-tourisme.com",
       "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
       "collectedAt": "2026-12-12",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  },
+  {
+    "id": "cimetiere-saint-pierre",
+    "slug": "cimetiere-saint-pierre",
+    "type": "place",
+    "status": "to_review",
+    "featured": false,
+    "name": {
+      "fr": "Cimeti?re Saint-Pierre",
+      "en": "Saint-Pierre Cemetery"
+    },
+    "description": {
+      "fr": "Site historique associ? ? la p?riode de la piraterie. Il se trouve face ? l??lot Madame et ? la premi?re ?glise de Madagascar b?tie en dur, en 1857.",
+      "en": "A historic site associated with the age of piracy, opposite ?lot Madame and Madagascar?s first masonry church, built in 1857."
+    },
+    "category": "heritage",
+    "tags": [
+      "patrimoine",
+      "histoire"
+    ],
+    "location": {
+      "zone": "Ambodifotatra",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/Sites-touristiques-Cimetiere-de-Saint-Pierre-1.png",
+      "gallery": [],
+      "credit": "Photo source: OTSM; photographer and reuse permission pending",
+      "alt": "Cimeti?re Saint-Pierre ? Sainte-Marie",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/"
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "collectedAt": "2026-12-13",
       "originalContentPreserved": true
     },
     "verification": {

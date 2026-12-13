@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "id": "baleines-sainte-marie",
+    "slug": "baleines-sainte-marie",
+    "type": "experience",
+    "status": "to_review",
+    "featured": true,
+    "name": {
+      "fr": "Observer les baleines",
+      "en": "Whale watching"
+    },
+    "description": {
+      "fr": "Le canal de Sainte-Marie accueille des baleines ? bosse pendant l?hiver austral. Les dates, les conditions et les prestataires sont ? v?rifier avant le s?jour.",
+      "en": "Humpback whales visit the Sainte-Marie Channel during the southern winter. Dates, conditions and operators should be confirmed before travel."
+    },
+    "category": "nature",
+    "tags": [
+      "baleines",
+      "nature"
+    ],
+    "location": {
+      "zone": "Canal de Sainte-Marie",
+      "address": "",
+      "latitude": null,
+      "longitude": null
+    },
+    "contact": {
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "website": "",
+      "facebook": "",
+      "instagram": ""
+    },
+    "media": {
+      "cover": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/baleine-home.png",
+      "gallery": [],
+      "credit": "Photo source: OTSM; photographer and reuse permission pending",
+      "alt": "Baleine ? bosse dans le canal de Sainte-Marie",
+      "sourceUrl": "https://saintemarie-tourisme.com/un-nid-a-baleines/"
+    },
+    "information": {
+      "services": [],
+      "openingHours": null,
+      "priceRange": null
+    },
+    "source": {
+      "website": "saintemarie-tourisme.com",
+      "sourceUrl": "https://saintemarie-tourisme.com/un-nid-a-baleines/",
+      "collectedAt": "2026-12-13",
+      "originalContentPreserved": true
+    },
+    "verification": {
+      "status": "to_review",
+      "lastVerifiedAt": null,
+      "verifiedBy": "",
+      "imageRightsStatus": "unknown"
+    }
+  }
+]

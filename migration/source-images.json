@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "id": "island-header-01",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/OTSM-HEADBANNER-slide-5.jpg",
+    "page": "https://saintemarie-tourisme.com/sites-touristiques/",
+    "usage": "home-hero",
+    "alt": "Sainte-Marie island landscape photo from OTSM",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "whale-home",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/baleine-home.png",
+    "page": "https://saintemarie-tourisme.com/un-nid-a-baleines/",
+    "usage": "home-hero,catalogue:baleines-sainte-marie",
+    "alt": "Humpback whale in the Sainte-Marie channel",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "amora-02",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/AMORA02.jpg",
+    "page": "https://saintemarie-tourisme.com/adherent/amora/",
+    "usage": "home-hero,catalogue:amora",
+    "alt": "AMORA hotel bedroom in Ambodifotatra",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "mangrove-02",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/MANGROVEGOURMANDE-02.jpg",
+    "page": "https://saintemarie-tourisme.com/adherent/mangrove-gourmande/",
+    "usage": "home-hero,catalogue:mangrove-gourmande",
+    "alt": "Mangrove Gourmande restaurant",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "pirates-cemetery",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/Sites-touristiques-Cimetiere-de-Saint-Pierre-1.png",
+    "page": "https://saintemarie-tourisme.com/sites-touristiques/",
+    "usage": "home-hero,catalogue:cimetiere-saint-pierre",
+    "alt": "Historic Saint-Pierre cemetery",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "mangrove-06",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/MANGROVEGOURMANDE-06.jpg",
+    "page": "https://saintemarie-tourisme.com/adherent/mangrove-gourmande/",
+    "usage": "gallery:mangrove-gourmande",
+    "alt": "Mangrove Gourmande gallery photo",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "whale-grand",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/baleine-grand.png",
+    "page": "https://saintemarie-tourisme.com/un-nid-a-baleines/",
+    "usage": "editorial-banner",
+    "alt": "Humpback whale photo published by OTSM",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "saint-pierre-06",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2023/06/Sites-touristiques-Cimetiere-de-Saint-Pierre-6.png",
+    "page": "https://saintemarie-tourisme.com/sites-touristiques/",
+    "usage": "gallery:sites-touristiques",
+    "alt": "Saint-Pierre cemetery gallery photo",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  },
+  {
+    "id": "island-pxl",
+    "url": "https://saintemarie-tourisme.com/wp-content/uploads/2024/05/PXL_20240208_112818016.MP_-scaled.jpg",
+    "page": "https://saintemarie-tourisme.com/sites-touristiques/",
+    "usage": "catalogue:baie-ampanihy",
+    "alt": "Tourism site photo published on OTSM",
+    "credit": "OTSM source image; photographer and license unverified",
+    "rightsStatus": "unknown",
+    "downloaded": false
+  }
+]

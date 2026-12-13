@@ -1,33 +1,37 @@
 {
   "source": "https://saintemarie-tourisme.com/",
-  "collectedAt": "2026-12-12",
+  "collectedAt": "2026-12-13",
   "status": "partial",
   "counts": {
     "pagesIdentifiedInHomeNavigation": 29,
     "categoryPagesAnalyzed": 9,
-    "individualPagesFullyExtracted": 0,
-    "placesImported": 3,
+    "individualPagesFullyExtracted": 3,
+    "placesImported": 4,
     "accommodationsImported": 3,
     "restaurantsImported": 2,
-    "experiencesImported": 0,
+    "experiencesImported": 1,
     "providersImported": 0,
     "editorialArticlesImported": 0,
-    "imagesIdentified": 0,
+    "imagesIdentified": 9,
     "imagesDownloaded": 0,
     "potentialDuplicates": 0,
     "publishedEntries": 0
   },
   "notes": [
     "The accommodation category page exposed 26 listings and the restaurant category page exposed 7. Only the entries counted above have normalized summaries.",
-    "No individual establishment detail pages have been fully extracted. This report is partial and does not claim complete site migration.",
+    "Only three individual pages have been reviewed so far (AMORA, Mangrove Gourmande and whale content); this report does not claim complete site migration.",
     "The source content is primarily in French. English entries are working translations awaiting OTSM review.",
-    "No source-site image has been copied into the project. Temporary CSS images are illustrative and require replacement by licensed destination photography."
+    "The preview now uses image URLs published on OTSM pages for the automatic hero and selected listings. The files have not yet been copied into project storage; photographer credits and reuse rights remain unverified.",
+    "Nine image URLs published on OTSM pages are catalogued and referenced by the preview; source files were not copied locally because the local environment could not resolve the source host. Rights and photographer credits remain unknown.",
+    "A cemetery heritage listing and a whale-watching seasonal experience were added from their OTSM editorial pages; both remain pending review.",
+    "Three individual editorial/listing pages (AMORA, Mangrove Gourmande and whale content) were examined; remaining listing detail pages are still to be reviewed."
   ],
   "nextSteps": [
     "Inventory all category and individual detail URLs",
     "Extract source content and image references with per-page provenance",
     "Determine image rights and credit before publishing",
     "Complete duplicate and missing-data review",
-    "Have OTSM review content and English translations"
+    "Have OTSM review content and English translations",
+    "Copy approved image files into project storage and verify image credits before production publication"
   ]
 }

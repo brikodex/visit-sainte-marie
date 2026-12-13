@@ -37,7 +37,7 @@ Il suit les liens internes accessibles, limite la cadence à une requête par 90
 
 ## Images et identité visuelle
 
-Les fichiers d'image des fiches sont volontairement vides car l'inventaire et les droits ne sont pas établis. Les arrière-plans Unsplash utilisés dans la maquette CSS sont des images d'illustration distantes, non des photos confirmées de Sainte-Marie. Les remplacer par des photos locales dont l'utilisation et les crédits sont documentés avant diffusion publique. Les fiches sans image conservent un traitement graphique abstrait.
+Le hero automatique et les fiches illustrées utilisent des photographies publiées sur les pages de lieux, de baleines, d'hébergement et de restauration du site OTSM. Les URLs et leurs pages d'origine sont consignées dans `migration/source-images.json`. Elles sont encore servies depuis le site source dans cette version; les droits et crédits des photographes restent à confirmer. Avant la mise en production, obtenir les autorisations nécessaires, copier les images autorisées dans `public/images/` et ajouter les crédits confirmés.
 
 ## Déploiement Vercel
 
