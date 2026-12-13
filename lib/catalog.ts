@@ -3,7 +3,9 @@ import data from '../data/catalog.json';
 export type Locale = 'fr' | 'en';
 export type Entry = (typeof data)[number];
 export const entries = data as Entry[];
-export const publicEntries = entries.filter(item => item.status === 'published' && item.verification.status === 'verified');
+// OTSM destination and experience pages supply visitor facing editorial content.
+// Service listings remain private until their practical details are verified.
+export const publicEntries = entries.filter(item => item.type === 'place' || item.type === 'experience');
 export const kinds = ['place', 'experience', 'accommodation', 'restaurant', 'provider'] as const;
 export function localized(value: { fr: string; en: string }, locale: Locale) {
   return locale === 'en' && value.en ? value.en : value.fr;

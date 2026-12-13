@@ -1,9 +1,17 @@
 {
   "name": "Visit Sainte-Marie",
   "short_name": "Sainte-Marie",
-  "description": "Guide touristique de l'�le Sainte-Marie, Madagascar",
+  "description": "Guide touristique de lâ€™Ã®le Sainte-Marie, Madagascar",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f4f2ec",
-  "theme_color": "#123f3a"
+  "theme_color": "#f4f2ec",
+  "icons": [
+    {
+      "src": "/images/otsm-official-logo.png",
+      "sizes": "224x244",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }

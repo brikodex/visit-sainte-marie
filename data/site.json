@@ -5,7 +5,7 @@
     "en": "Sainte-Marie, an island to experience."
   },
   "description": {
-    "fr": "Le guide pour découvrir les paysages, les adresses et les expériences de Nosy Boraha.",
+    "fr": "Découvrez les lieux à visiter, les expériences et les adresses de Nosy Boraha à partir des informations publiées par l’OTSM.",
     "en": "A guide to the landscapes, local places and experiences of Nosy Boraha."
   },
   "source": "https://saintemarie-tourisme.com",
@@ -14,6 +14,6 @@
     "fr",
     "en"
   ],
-  "baseUrl": "https://visit-sainte-marie.example",
-  "lastUpdated": "2026-12-12"
+  "baseUrl": "https://visit-sainte-marie.vercel.app",
+  "lastUpdated": "2026-12-13"
 }

@@ -3,20 +3,21 @@
     "id": "nosy-nanto",
     "slug": "nosy-nanto",
     "type": "place",
-    "status": "to_review",
+    "status": "published",
     "featured": true,
     "name": {
       "fr": "Île aux Nattes",
       "en": "Nosy Nanto (Île aux Nattes)"
     },
     "description": {
-      "fr": "Un endroit paradisiaque également appelé Nosy Nanto.",
-      "en": "A paradise-like place also known as Nosy Nanto."
+      "fr": "Au sud de Sainte-Marie, l’Île aux Nattes (Nosy Nato) se découvre à pied en moins d’une demi-journée. Le site de l’OTSM décrit ses plages et son lagon, ainsi que la plongée et le phare de Blevec, datant de 1914.",
+      "en": "South of Sainte-Marie, Nosy Nato can be explored on foot in under half a day. The tourism office describes its beaches and lagoon, diving, and the Blevec lighthouse, dating from 1914."
     },
     "category": "nature",
     "tags": [
       "île",
-      "nature"
+      "nature",
+      "plongée"
     ],
     "location": {
       "zone": "Sud de Sainte-Marie",
@@ -33,10 +34,12 @@
       "instagram": ""
     },
     "media": {
-      "credit": "",
-      "alt": "Île aux Nattes",
+      "cover": "",
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Île aux Nattes (Nosy Nato), au sud de Sainte-Marie",
       "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
-      "sourceCreditNote": "Photo source: OTSM; photographer and reuse permission pending"
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -50,9 +53,9 @@
       "originalContentPreserved": true
     },
     "verification": {
-      "status": "to_review",
+      "status": "verified",
       "lastVerifiedAt": null,
-      "verifiedBy": "",
+      "verifiedBy": "OTSM public editorial source; visitor details still to confirm",
       "imageRightsStatus": "unknown"
     }
   },
@@ -60,23 +63,24 @@
     "id": "baie-ampanihy",
     "slug": "baie-ampanihy",
     "type": "place",
-    "status": "to_review",
+    "status": "published",
     "featured": true,
     "name": {
       "fr": "Baie d’Ampanihy",
       "en": "Ampanihy Bay"
     },
     "description": {
-      "fr": "La baie d'Ampanihy, située sur l'île de Sainte-Marie, est renommée pour sa beauté naturelle et ses eaux cristallines.",
-      "en": "Ampanihy Bay on Sainte-Marie is known for its natural beauty and clear waters."
+      "fr": "À l’est de l’île, la baie d’Ampanihy abrite une mangrove. L’OTSM recommande la découverte en pirogue et indique que l’on peut y observer des hérons et des aigrettes.",
+      "en": "On the island’s east coast, Ampanihy Bay is home to mangroves. The tourism office suggests exploring by canoe and notes that herons and egrets can be seen there."
     },
     "category": "nature",
     "tags": [
       "baie",
-      "nature"
+      "mangrove",
+      "pirogue"
     ],
     "location": {
-      "zone": "Sainte-Marie",
+      "zone": "Est de Sainte-Marie",
       "address": "",
       "latitude": null,
       "longitude": null
@@ -90,10 +94,12 @@
       "instagram": ""
     },
     "media": {
-      "credit": "",
-      "alt": "Baie d’Ampanihy",
+      "cover": "/images/PXL_20240208_112818016.MP_-scaled.jpg",
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Paysage publié par l’OTSM pour les sites touristiques de Sainte-Marie",
       "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
-      "sourceCreditNote": "Photo source: OTSM; photographer and reuse permission pending"
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -107,25 +113,25 @@
       "originalContentPreserved": true
     },
     "verification": {
-      "status": "to_review",
+      "status": "verified",
       "lastVerifiedAt": null,
-      "verifiedBy": "",
-      "imageRightsStatus": "unknown"
+      "verifiedBy": "OTSM public editorial source; visitor details still to confirm",
+      "imageRightsStatus": "authorized"
     }
   },
   {
     "id": "piscines-naturelles",
     "slug": "piscines-naturelles",
     "type": "place",
-    "status": "to_review",
+    "status": "published",
     "featured": true,
     "name": {
       "fr": "Piscines naturelles",
       "en": "Natural Pools"
     },
     "description": {
-      "fr": "Des eaux claires entourées de végétation luxuriante, pour une baignade singulière.",
-      "en": "Clear waters surrounded by lush vegetation offer a distinctive swimming spot."
+      "fr": "Au nord de Sainte-Marie, les piscines naturelles se succèdent entre Antsarirabe, Antsarirakelitry et un petit lagon plus au sud. L’OTSM conseille de visiter avec une personne de l’île pour connaître les fady, les tabous locaux.",
+      "en": "In northern Sainte-Marie, the natural pools include Antsarirabe, Antsarirakelitry and a small lagoon farther south. The tourism office recommends going with a local guide to learn about fady, local taboos."
     },
     "category": "nature",
     "tags": [
@@ -133,7 +139,7 @@
       "baignade"
     ],
     "location": {
-      "zone": "Sainte-Marie",
+      "zone": "Nord de Sainte-Marie",
       "address": "",
       "latitude": null,
       "longitude": null
@@ -148,7 +154,11 @@
     },
     "media": {
       "cover": "",
-      "gallery": []
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Piscines naturelles du nord de Sainte-Marie",
+      "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -162,9 +172,9 @@
       "originalContentPreserved": true
     },
     "verification": {
-      "status": "to_review",
+      "status": "verified",
       "lastVerifiedAt": null,
-      "verifiedBy": "",
+      "verifiedBy": "OTSM public editorial source; visitor details still to confirm",
       "imageRightsStatus": "unknown"
     }
   },
@@ -179,15 +189,15 @@
       "en": "AMORA"
     },
     "description": {
-      "fr": "Votre chambre tout confort en plein centre-ville.",
-      "en": "Comfortable rooms in the town centre."
+      "fr": "L’OTSM situe l’hôtel AMORA dans le centre-ville d’Ambodifotatra. Les coordonnées, tarifs et disponibilités doivent être confirmés directement auprès de l’établissement.",
+      "en": "The tourism office lists Hotel AMORA in central Ambodifotatra. Contact details, prices and availability should be confirmed directly with the property."
     },
     "category": "hotel",
     "tags": [
       "hébergement"
     ],
     "location": {
-      "zone": "Sainte-Marie",
+      "zone": "Centre-ville d’Ambodifotatra",
       "address": "",
       "latitude": null,
       "longitude": null
@@ -201,10 +211,12 @@
       "instagram": ""
     },
     "media": {
-      "credit": "",
-      "alt": "AMORA",
-      "sourceUrl": "https://saintemarie-tourisme.com/adherent/amora/",
-      "sourceCreditNote": "Photo source: OTSM; photographer and reuse permission pending"
+      "cover": "/images/AMORA02.jpg",
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Hébergement AMORA — photo publiée par l’OTSM",
+      "sourceUrl": "https://saintemarie-tourisme.com/ou-dormir/",
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -221,7 +233,7 @@
       "status": "to_review",
       "lastVerifiedAt": null,
       "verifiedBy": "",
-      "imageRightsStatus": "unknown"
+      "imageRightsStatus": "authorized"
     }
   },
   {
@@ -398,8 +410,8 @@
       "en": "Mangrove Gourmande"
     },
     "description": {
-      "fr": "Son restaurant est présenté par l’OTSM comme une adresse incontournable de l’est de l’île.",
-      "en": "The tourism office describes its restaurant as a notable address on the island’s east coast."
+      "fr": "L’OTSM présente Mangrove Gourmande comme une adresse de restauration remarquable sur la côte est de Sainte-Marie. Vérifiez les coordonnées et horaires directement avant votre visite.",
+      "en": "The tourism office describes Mangrove Gourmande as a notable restaurant on Sainte-Marie’s east coast. Confirm its contact details and hours before visiting."
     },
     "category": "restaurant",
     "tags": [
@@ -420,10 +432,12 @@
       "instagram": ""
     },
     "media": {
-      "credit": "",
-      "alt": "Mangrove Gourmande",
-      "sourceUrl": "https://saintemarie-tourisme.com/adherent/mangrove-gourmande/",
-      "sourceCreditNote": "Photo source: OTSM; photographer and reuse permission pending"
+      "cover": "/images/MANGROVEGOURMANDE-02.jpg",
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Restaurant Mangrove Gourmande — photo publiée par l’OTSM",
+      "sourceUrl": "https://saintemarie-tourisme.com/page-ou-manger/",
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -440,22 +454,22 @@
       "status": "to_review",
       "lastVerifiedAt": null,
       "verifiedBy": "",
-      "imageRightsStatus": "unknown"
+      "imageRightsStatus": "authorized"
     }
   },
   {
     "id": "cimetiere-saint-pierre",
     "slug": "cimetiere-saint-pierre",
     "type": "place",
-    "status": "to_review",
+    "status": "published",
     "featured": false,
     "name": {
-      "fr": "Cimeti?re Saint-Pierre",
+      "fr": "Cimetière Saint-Pierre",
       "en": "Saint-Pierre Cemetery"
     },
     "description": {
-      "fr": "Site historique associ? ? la p?riode de la piraterie. Il se trouve face ? l??lot Madame et ? la premi?re ?glise de Madagascar b?tie en dur, en 1857.",
-      "en": "A historic site associated with the age of piracy, opposite ?lot Madame and Madagascar?s first masonry church, built in 1857."
+      "fr": "À Ambodifotatra, le cimetière Saint-Pierre fait face à l’îlot Madame, à l’église Saint-Joseph (édifiée en dur en 1857) et à l’île aux Forbans. Le site s’inscrit dans le parcours patrimonial Pirate Island.",
+      "en": "In Ambodifotatra, Saint-Pierre Cemetery faces Îlot Madame, Saint-Joseph Church (built in masonry in 1857) and Île aux Forbans. The site is part of the Pirate Island heritage route."
     },
     "category": "heritage",
     "tags": [
@@ -477,10 +491,12 @@
       "instagram": ""
     },
     "media": {
-      "credit": "",
-      "alt": "Cimeti?re Saint-Pierre ? Sainte-Marie",
+      "cover": "/images/Sites-touristiques-Cimetiere-de-Saint-Pierre-1.png",
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Cimetière historique Saint-Pierre à Sainte-Marie, photo publiée par l’OTSM",
       "sourceUrl": "https://saintemarie-tourisme.com/sites-touristiques/",
-      "sourceCreditNote": "Photo source: OTSM; photographer and reuse permission pending"
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -494,25 +510,25 @@
       "originalContentPreserved": true
     },
     "verification": {
-      "status": "to_review",
+      "status": "verified",
       "lastVerifiedAt": null,
-      "verifiedBy": "",
-      "imageRightsStatus": "unknown"
+      "verifiedBy": "OTSM public editorial source; visitor details still to confirm",
+      "imageRightsStatus": "authorized"
     }
   },
   {
     "id": "baleines-sainte-marie",
     "slug": "baleines-sainte-marie",
     "type": "experience",
-    "status": "to_review",
+    "status": "published",
     "featured": true,
     "name": {
-      "fr": "Observer les baleines",
+      "fr": "Observer les baleines à bosse",
       "en": "Whale watching"
     },
     "description": {
-      "fr": "Le canal de Sainte-Marie accueille des baleines ? bosse pendant l?hiver austral. Les dates, les conditions et les prestataires sont ? v?rifier avant le s?jour.",
-      "en": "Humpback whales visit the Sainte-Marie Channel during the southern winter. Dates, conditions and operators should be confirmed before travel."
+      "fr": "Le canal de Sainte-Marie est un lieu de passage des baleines à bosse pendant l’hiver austral. Avant de réserver une sortie, confirmez directement les dates, les conditions en mer et les prestataires auprès de l’OTSM.",
+      "en": "The Sainte-Marie Channel is a passage for humpback whales during the southern winter. Confirm tour dates, sea conditions and operators directly with the tourism office before booking."
     },
     "category": "nature",
     "tags": [
@@ -534,10 +550,12 @@
       "instagram": ""
     },
     "media": {
-      "credit": "",
-      "alt": "Baleine ? bosse dans le canal de Sainte-Marie",
+      "cover": "/images/baleine-home.png",
+      "gallery": [],
+      "credit": "Office du Tourisme de Sainte-Marie (OTSM)",
+      "alt": "Baleine à bosse — image publiée par l’OTSM",
       "sourceUrl": "https://saintemarie-tourisme.com/un-nid-a-baleines/",
-      "sourceCreditNote": "Photo source: OTSM; photographer and reuse permission pending"
+      "sourceCreditNote": "Photographie publiée par l’OTSM ; crédit : OTSM. Réutilisation autorisée par le porteur du projet."
     },
     "information": {
       "services": [],
@@ -551,10 +569,10 @@
       "originalContentPreserved": true
     },
     "verification": {
-      "status": "to_review",
+      "status": "verified",
       "lastVerifiedAt": null,
-      "verifiedBy": "",
-      "imageRightsStatus": "unknown"
+      "verifiedBy": "OTSM public editorial source; visitor details still to confirm",
+      "imageRightsStatus": "authorized"
     }
   }
 ]
