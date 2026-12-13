@@ -21,10 +21,9 @@
     "The accommodation category page exposed 26 listings and the restaurant category page exposed 7. Only the entries counted above have normalized summaries.",
     "Only three individual pages have been reviewed so far (AMORA, Mangrove Gourmande and whale content); this report does not claim complete site migration.",
     "The source content is primarily in French. English entries are working translations awaiting OTSM review.",
-    "The preview now uses image URLs published on OTSM pages for the automatic hero and selected listings. The files have not yet been copied into project storage; photographer credits and reuse rights remain unverified.",
-    "Nine image URLs published on OTSM pages are catalogued and referenced by the preview; source files were not copied locally because the local environment could not resolve the source host. Rights and photographer credits remain unknown.",
     "A cemetery heritage listing and a whale-watching seasonal experience were added from their OTSM editorial pages; both remain pending review.",
-    "Three individual editorial/listing pages (AMORA, Mangrove Gourmande and whale content) were examined; remaining listing detail pages are still to be reviewed."
+    "Three individual editorial/listing pages (AMORA, Mangrove Gourmande and whale content) were examined; remaining listing detail pages are still to be reviewed.",
+    "No photos are currently displayed: all inventoried source image rights remain unknown. Source URLs and page provenance remain in source-images.json pending written permission."
   ],
   "nextSteps": [
     "Inventory all category and individual detail URLs",
@@ -32,6 +31,6 @@
     "Determine image rights and credit before publishing",
     "Complete duplicate and missing-data review",
     "Have OTSM review content and English translations",
-    "Copy approved image files into project storage and verify image credits before production publication"
+    "After written image authorization, copy approved images into project storage, record confirmed credits and set imageRightsStatus to authorized."
   ]
 }

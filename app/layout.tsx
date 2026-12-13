@@ -3,11 +3,10 @@ import { RouteAnnouncer } from '../components/route-announcer';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://visit-sainte-marie.example'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://visit-sainte-marie.example'),
   title: { default: 'Visit Sainte-Marie — Une île à vivre', template: '%s — Visit Sainte-Marie' },
   description: 'Découvrez les lieux, les expériences et les adresses de l’île Sainte-Marie, Nosy Boraha, Madagascar.',
   openGraph: { type: 'website', locale: 'fr_MG', title: 'Visit Sainte-Marie', description: 'Sainte-Marie, une île à vivre.' },
-  alternates: { canonical: '/' },
   manifest: '/manifest.json',
   robots: { index: true, follow: true },
   icons: { icon: '/icon.svg' }

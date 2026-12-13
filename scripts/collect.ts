@@ -5,6 +5,7 @@
  */
 import { writeFile } from 'node:fs/promises';
 
+async function main() {
 const origin = 'https://saintemarie-tourisme.com';
 const seed = `${origin}/`;
 const maxPages = Number(process.env.COLLECT_MAX_PAGES || 180);
@@ -32,3 +33,7 @@ await writeFile('migration/source-images.json',JSON.stringify([...imageMap].map(
 const report={source:origin,collectedAt:startedAt,status:queue.length||failures.length?'partial':'discovery_complete',counts:{pagesAttempted:seen.size,pagesFetched:records.length,failedPages:failures.length,uniqueImageUrls:imageMap.size,downloadedImages:0,detailPagesExtracted:0},failures,notice:'Image URLs are inventoried only. Copyright and reuse permission require separate review. This discovery crawl does not extract or publish listing records.'};
 await writeFile('migration/migration-report.json',JSON.stringify(report,null,2));
 console.log(`Saved inventory: ${records.length} pages, ${imageMap.size} image URLs, ${failures.length} failures.`);
+
+}
+
+void main().catch(error => { console.error(error); process.exitCode = 1; });

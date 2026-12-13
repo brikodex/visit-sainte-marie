@@ -1,1 +1,19 @@
-{"name":"Visit Sainte-Marie","tagline":{"fr":"Sainte-Marie, une île à vivre.","en":"Sainte-Marie, an island to experience."},"description":{"fr":"Le guide pour découvrir les paysages, les adresses et les expériences de Nosy Boraha.","en":"A guide to the landscapes, local places and experiences of Nosy Boraha."},"source":"https://saintemarie-tourisme.com","defaultLocale":"fr","locales":["fr","en"],"baseUrl":"https://visit-sainte-marie.example","lastUpdated":"2026-12-12"}
+{
+  "name": "Visit Sainte-Marie",
+  "tagline": {
+    "fr": "Sainte-Marie, une île à vivre.",
+    "en": "Sainte-Marie, an island to experience."
+  },
+  "description": {
+    "fr": "Le guide pour découvrir les paysages, les adresses et les expériences de Nosy Boraha.",
+    "en": "A guide to the landscapes, local places and experiences of Nosy Boraha."
+  },
+  "source": "https://saintemarie-tourisme.com",
+  "defaultLocale": "fr",
+  "locales": [
+    "fr",
+    "en"
+  ],
+  "baseUrl": "https://visit-sainte-marie.example",
+  "lastUpdated": "2026-12-12"
+}

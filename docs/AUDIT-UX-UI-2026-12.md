@@ -1,5 +1,13 @@
 # Audit UX/UI et plan de refonte — Visit Sainte-Marie
 
+## Revue PRD V3 — 13 décembre 2026
+
+Après le PRD V3 transmis, le système racine `DESIGN.md` et les tokens CSS ont été alignés sur la palette et les familles typographiques prescrites. `AGENTS.md` et `WIREFRAMES.md` documentent respectivement les règles de construction et les structures actuelles/proposées.
+
+Corrections de conformité appliquées : rotation automatique du hero supprimée; le hero et ses images utilisent uniquement des photos associées à une fiche publiée, vérifiée et explicitement autorisée, sinon ils affichent un fond typographique; l'exposition publique et les fiches statiques filtrent désormais les seuls contenus `published` et `verified`; les enregistrements en révision ne sont plus listés dans le sitemap. Aucun enregistrement du catalogue courant ne satisfait ces critères, de sorte que la liste publique est volontairement vide jusqu'à validation OTSM.
+
+Limites constatées face au PRD V3 : la carte Leaflet, les pages éditoriales et les routes dédiées par rubrique ne sont pas implémentées; la carte reste un état informatif sans carte interactive. Les médias OTSM sont encore des références distantes et leurs droits restent `unknown`. Ces limites sont décrites dans les wireframes et ne sont pas présentées comme des fonctions terminées.
+
 ## Portée
 
 Audit statique de l’application avant refonte : navigation, accueil, catalogue, fiches, favoris, langue, cartes, textes d’interface, imagerie, responsive et états d’accessibilité. La version ne disposait pas de capture ni de build local au moment de l’audit; les constats décrivent le code et ses comportements implémentés, pas des mesures de tests utilisateurs.

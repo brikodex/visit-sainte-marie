@@ -1,6 +1,6 @@
 # VISIT SAINTE-MARIE
 
-Guide bilingue mobile-first de découverte de Nosy Boraha. Stack: Next.js App Router, React, TypeScript, Tailwind CSS 4 (tokens et styles dans `app/globals.css`), fichiers JSON, Vercel.
+Guide bilingue mobile-first de Nosy Boraha. Stack : Next.js App Router, React, TypeScript, Tailwind CSS 4, JSON versionné et Vercel.
 
 ## Démarrer
 
@@ -9,41 +9,28 @@ npm install
 npm run dev
 ```
 
-Pages: accueil `/`, catalogue `/catalogue`, fiche `/fiche/[slug]`, carte `/carte`, favoris `/favoris`. Le choix de langue est disponible en haut de page. Les favoris sont conservés localement sur l'appareil, aucun compte n'est requis.
+Routes disponibles : `/`, `/decouvrir`, `/lieux`, `/experiences`, `/hebergements`, `/restaurants`, `/prestataires`, `/guides`, `/circuits`, `/itineraires`, `/informations-pratiques`, `/articles`, `/catalogue`, `/carte`, `/favoris` et `/fiche/[slug]`.
 
-## Catalogue et validation OTSM
+Les favoris et la langue sont conservés localement. Aucun compte n’est requis.
 
-Le contenu éditorial est dans `data/`; `data/catalog.json` est le catalogue unifié. Chaque fiche conserve une URL source et son statut. Aucune fiche n'est marquée publiée: les contenus importés restent à revoir. Les chaînes anglaises sont des traductions de travail, en attente de révision par l'OTSM. Les coordonnées absentes ne sont ni déduites ni inventées.
+## Catalogue et publication
 
-Modifier une fiche en copiant la forme d'un élément existant. Utiliser un identifiant et un slug stables, conserver la source, laisser les champs inconnus vides et garder `status: "to_review"` tant qu'une vérification éditoriale n'a pas été effectuée. Ne passer à `published` qu'après validation humaine et passage de `verification.status` à `verified`.
+`data/catalog.json` est le catalogue unifié. Chaque entrée conserve une source, un statut de revue et un statut de droits image. Seules les fiches `published` avec `verification.status: verified` sont exposées dans les pages publiques et le sitemap.
 
-```bash
-npm run validate
-```
+Les 10 fiches actuelles sont en révision. Les champs inconnus restent vides : aucune coordonnée, heure, tarif, disponibilité ou traduction provisoire ne doit être présentée comme vérifiée.
 
-La validation détecte les identifiants répétés, les statuts inconnus, les URLs sources absentes, les coordonnées partielles et les fiches publiques non vérifiées. Une version bilingue provisoire est affichée avec la fiche; le statut à vérifier reste visible.
+Afficher une photo uniquement lorsque ses droits sont autorisés, son crédit confirmé et son fichier approuvé stocké dans `public/images/`. Les URL et pages sources inventoriées restent dans `migration/source-images.json`. Aucune image à droits inconnus n’est affichée.
 
-## Audit et collecte
+Exécuter `npm run validate` après une modification de données, puis `npm run build` avant une publication.
 
-`migration/source-pages.json`, `source-images.json`, `migration-report.json`, `duplicate-report.json` et `missing-data-report.json` conservent les résultats de migration connus. L'état actuel est **partiel**: il ne constitue pas un inventaire complet de `saintemarie-tourisme.com`.
+## Collecte
 
-Un outil prudent de découverte est disponible dans `scripts/collect.ts`:
+Le rapport de migration est partiel et ne constitue pas un inventaire complet du site OTSM. `npm run collect` effectue une découverte à cadence limitée, sans télécharger les photos ni importer automatiquement les fiches. Vérifier les conditions et les règles d’accès du site source avant toute collecte. Archiver les rapports précédents avant de régénérer les inventaires.
 
-```bash
-npm run collect
-```
+## Design et architecture
 
-Il suit les liens internes accessibles, limite la cadence à une requête par 900 ms, fixe un maximum de pages (variable `COLLECT_MAX_PAGES`, 180 par défaut) et inventorie les URLs d'images sans télécharger les fichiers. Vérifier les règles d'accès et conditions du site avant exécution. Le statut d'autorisation de chaque image reste `unknown` jusqu'à confirmation. Le script remplace les rapports de pages, images et collecte par ses mesures réelles; archiver le rapport précédent dans Git avant nouvelle collecte.
+`DESIGN.md` fixe les règles visuelles. `AGENTS.md` fixe les conventions techniques. `WIREFRAMES.md` distingue les pages existantes des gabarits qui attendent du contenu vérifié. Unslop sert à relire les textes ; Awesome DESIGN.md sert de référence documentaire sans copier une identité de marque.
 
-## Images et identité visuelle
+## Déploiement
 
-Le hero automatique et les fiches illustrées utilisent des photographies publiées sur les pages de lieux, de baleines, d'hébergement et de restauration du site OTSM. Les URLs et leurs pages d'origine sont consignées dans `migration/source-images.json`. Elles sont encore servies depuis le site source dans cette version; les droits et crédits des photographes restent à confirmer. Avant la mise en production, obtenir les autorisations nécessaires, copier les images autorisées dans `public/images/` et ajouter les crédits confirmés.
-
-## Déploiement Vercel
-
-1. Remplacer `https://visit-sainte-marie.example` dans `app/layout.tsx`, `app/robots.ts`, `app/sitemap.ts` et `data/site.json` par le domaine validé par l'OTSM.
-2. Relire contenu, traduction et droits photo avec l'OTSM.
-3. Exécuter `npm run validate`, `npm run build`, puis connecter le dépôt à Vercel avec le preset Next.js.
-4. Ajouter le domaine et générer le QR seulement après validation de l'URL canonique.
-
-Le projet ne contient ni CMS fictif, ni stockage d'écriture sur le filesystem de Vercel, ni compte visiteur.
+Définir `NEXT_PUBLIC_SITE_URL` avec le domaine confirmé par l’OTSM. Tant que le domaine est inconnu, la valeur de secours `.example` ne convient pas à la diffusion. Faire relire le contenu, les traductions, les droits image et les mentions légales par l’OTSM avant la publication publique.
