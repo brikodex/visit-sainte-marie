@@ -1,4 +1,5 @@
-import type { Metadata } from 'next';
-import { Favourites } from '../../components/guide';
-export const metadata: Metadata = { title: 'Favoris', robots: { index: false, follow: false } };
-export default function Page(){return <Favourites/>;}
+import { FavouritesDirectory } from '../../components/public-site';
+import { getPublicEntries } from '../../lib/content/public';
+import { getRequestLocale } from '../../lib/i18n/locale';
+export const dynamic = 'force-dynamic';
+export default async function Page(){const [entries,locale]=await Promise.all([getPublicEntries(),getRequestLocale()]);return <FavouritesDirectory entries={entries} initialLocale={locale}/>;}

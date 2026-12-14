@@ -1,0 +1,13 @@
+'use client';
+
+import { useState } from 'react';
+import { saveHomepageSections } from '../../lib/content/admin-settings';
+type Section = { id: string; slug: string; enabled: boolean; sort_order: number; settings: Record<string, unknown> };
+export function HomepageEditor({ initial }: { initial: Section[] }) {
+  const [sections,setSections] = useState(initial); const [message,setMessage] = useState(''); const [busy,setBusy] = useState(false);
+  const [settingsJson,setSettingsJson] = useState<Record<string,string>>(()=>Object.fromEntries(initial.map((section)=>[section.id,JSON.stringify(section.settings,null,2)])));
+  function update(index:number,values:Partial<Section>){setSections(current=>current.map((item,i)=>i===index?{...item,...values}:item));}
+  async function save(){let next:Section[];try{next=sections.map((item)=>({...item,settings:JSON.parse(settingsJson[item.id]??'{}') as Record<string,unknown>}));}catch{setMessage('Le champ options doit contenir du JSON valide.');return;}setBusy(true);const result=await saveHomepageSections(next);setBusy(false);setMessage(result.ok?'Sections enregistrées.':result.error);}
+  function add(){const id=crypto.randomUUID();setSections(current=>[...current,{id,slug:'nouvelle-section',enabled:true,sort_order:current.length,settings:{}}]);setSettingsJson(current=>({...current,[id]:'{}'}));}
+  return <div className="admin-editor">{sections.map((section,index)=><div className="admin-home-row" key={section.id}><label>Identifiant de section<input value={section.slug} onChange={event=>update(index,{slug:event.target.value})}/></label><label>Ordre<input type="number" min={0} value={section.sort_order} onChange={event=>update(index,{sort_order:Number(event.target.value)})}/></label><label className="admin-checkbox"><input type="checkbox" checked={section.enabled} onChange={event=>update(index,{enabled:event.target.checked})}/> Affichée</label><label className="admin-home-settings">Options JSON<textarea rows={4} value={settingsJson[section.id]??'{}'} onChange={event=>setSettingsJson(current=>({...current,[section.id]:event.target.value}))}/></label></div>)}<div className="admin-form-actions"><button className="admin-secondary" onClick={add}>Ajouter une section</button><button className="admin-primary" disabled={busy} onClick={save}>{busy?'Enregistrement…':'Enregistrer les sections'}</button></div>{message&&<p role="status">{message}</p>}<p>Pour la section <code>hero</code>, ajoutez dans les options l’identifiant <code>cover_media_id</code> d’un média publié et autorisé. Les accès principaux à l’annuaire restent toujours visibles sur la page QR.</p></div>;
+}

@@ -1,4 +1,12 @@
 import type { MetadataRoute } from 'next';
-import { publicEntries } from '../lib/catalog';
-const base=process.env.NEXT_PUBLIC_SITE_URL || 'https://visit-sainte-marie.example';
-export default function sitemap():MetadataRoute.Sitemap{return [{url:base,lastModified:new Date(),changeFrequency:'weekly',priority:1},{url:`${base}/catalogue`,changeFrequency:'weekly',priority:.8},{url:`${base}/carte`,changeFrequency:'monthly',priority:.6},...publicEntries.map(item=>({url:`${base}/fiche/${item.slug}`,changeFrequency:'monthly' as const,priority:.7}))];}
+import { getPublicEntries } from '../lib/content/public';
+
+const base = process.env.NEXT_PUBLIC_SITE_URL || 'https://visit-sainte-marie.vercel.app';
+export const dynamic = 'force-dynamic';
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const entries = await getPublicEntries();
+  const paths = ['/','/lieux','/experiences','/hebergements','/restaurants','/carte'];
+  return [...paths.map((path) => ({ url: `${base}/fr${path === '/' ? '/' : path}`, changeFrequency: 'weekly' as const, priority: path === '/' ? 1 : .7 })),
+    ...paths.map((path) => ({ url: `${base}/en${path === '/' ? '/' : path}`, changeFrequency: 'weekly' as const, priority: .5 })),
+    ...entries.flatMap((item) => (['fr','en'] as const).map((locale) => ({ url: `${base}/${locale}/fiche/${item.slug}`, changeFrequency: 'monthly' as const, priority: .6 })))];
+}

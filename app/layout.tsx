@@ -1,6 +1,10 @@
 import type { Metadata, Viewport } from 'next';
 import { RouteAnnouncer } from '../components/route-announcer';
 import './globals.css';
+import './qr.css';
+import './qr-theme.css';
+import 'leaflet/dist/leaflet.css';
+import { getRequestLocale } from '../lib/i18n/locale';
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://visit-sainte-marie.vercel.app'),
@@ -10,6 +14,7 @@ export const metadata: Metadata = {
   manifest: '/manifest.json', robots: { index: true, follow: true }, icons: { icon: '/icon.svg' }
 };
 export const viewport: Viewport = { themeColor: '#f4f2ec', width: 'device-width', initialScale: 1 };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="fr"><body><RouteAnnouncer/>{children}</body></html>;
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const locale = await getRequestLocale();
+  return <html lang={locale}><body><RouteAnnouncer/>{children}</body></html>;
 }
