@@ -1,36 +1,43 @@
-# VISIT SAINTE-MARIE
+# Visit Sainte-Marie
 
-Guide bilingue mobile-first de Nosy Boraha. Stack : Next.js App Router, React, TypeScript, Tailwind CSS 4, JSON versionné et Vercel.
+Mobile-first bilingual visitor directory and Supabase-backed editorial CMS for Sainte-Marie (Nosy Boraha), Madagascar.
 
-## Démarrer
+## Stack
 
-```bash
+Next.js 15 App Router, React 19, TypeScript strict, Tailwind CSS 4, Supabase PostgreSQL/Auth/Storage, Zod, React Hook Form, Tiptap, Leaflet/OpenStreetMap and Vercel.
+
+## Local development
+
+```powershell
 npm install
+Copy-Item .env.example .env.local
 npm run dev
 ```
 
-Routes disponibles : `/`, `/decouvrir`, `/lieux`, `/experiences`, `/hebergements`, `/restaurants`, `/prestataires`, `/guides`, `/circuits`, `/itineraires`, `/informations-pratiques`, `/articles`, `/catalogue`, `/carte`, `/favoris` et `/fiche/[slug]`.
+The public app intentionally shows an empty catalog until Supabase is configured and records are published. It does not use a mock CMS or production JSON fallback.
 
-Les favoris et la langue sont conservés localement. Aucun compte n’est requis.
+## Supabase setup
 
-## Catalogue et publication
+1. Create separate development and production Supabase projects.
+2. Apply `supabase/migrations/202612130001_initial_cms.sql` in the SQL editor or with Supabase CLI.
+3. Create the first Auth user and apply `supabase/bootstrap/first-super-admin.sql` after replacing the email placeholder.
+4. Configure `.env.local` from `.env.example`.
+5. Import existing source records with `python scripts/import_catalog_to_supabase.py` after reviewing the import target and rights states.
+6. Sign in at `/admin/login` and review every imported record before publishing.
 
-`data/catalog.json` est le catalogue unifié. Chaque entrée conserve une source, un statut de revue et un statut de droits image. Seules les fiches `published` avec `verification.status: verified` sont exposées dans les pages publiques et le sitemap.
+The application creates a private `visitor-media` bucket through the migration. A privileged key is required for invitations and the one-time migration only.
 
-Les 10 fiches actuelles sont en révision. Les champs inconnus restent vides : aucune coordonnée, heure, tarif, disponibilité ou traduction provisoire ne doit être présentée comme vérifiée.
+## Commands
 
-Afficher une photo uniquement lorsque ses droits sont autorisés, son crédit confirmé et son fichier approuvé stocké dans `public/images/`. Les URL et pages sources inventoriées restent dans `migration/source-images.json`. Aucune image à droits inconnus n’est affichée.
+- `npm run lint` — TypeScript check.
+- `npm run validate` — validate the retained migration catalogue.
+- `npm run build` — production build.
+- `python -m py_compile scripts/import_catalog_to_supabase.py` — check the importer syntax.
 
-Exécuter `npm run validate` après une modification de données, puis `npm run build` avant une publication.
+## Routes
 
-## Collecte
+The QR entry is `/` (French). `/fr/...` and `/en/...` provide locale-prefixed pages. Separate directories exist for places, experiences, accommodation, restaurants, providers, guides, circuits, articles and events. Admin routes are under `/admin`.
 
-Le rapport de migration est partiel et ne constitue pas un inventaire complet du site OTSM. `npm run collect` effectue une découverte à cadence limitée, sans télécharger les photos ni importer automatiquement les fiches. Vérifier les conditions et les règles d’accès du site source avant toute collecte. Archiver les rapports précédents avant de régénérer les inventaires.
+## Documentation
 
-## Design et architecture
-
-`DESIGN.md` fixe les règles visuelles. `AGENTS.md` fixe les conventions techniques. `WIREFRAMES.md` distingue les pages existantes des gabarits qui attendent du contenu vérifié. Unslop sert à relire les textes ; Awesome DESIGN.md sert de référence documentaire sans copier une identité de marque.
-
-## Déploiement
-
-Définir `NEXT_PUBLIC_SITE_URL` avec le domaine confirmé par l’OTSM. Tant que le domaine est inconnu, la valeur de secours `.example` ne convient pas à la diffusion. Faire relire le contenu, les traductions, les droits image et les mentions légales par l’OTSM avant la publication publique.
+Read `PRD.md`, `DESIGN.md`, `ARCHITECTURE.md`, `DATABASE-SCHEMA.md`, `SECURITY.md`, `CONTENT-MIGRATION.md`, `DATA-MIGRATION-REPORT.md`, `ADMIN-GUIDE.md` and `docs/DEPLOYMENT.md` before operating production.

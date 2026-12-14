@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
-import { ContentNoticePage } from '../../components/guide';
-export const metadata: Metadata = { title: 'Itineraires', robots: { index: false, follow: true } };
-export default function Page() { return <ContentNoticePage slug="itineraires"/>; }
+import { redirect } from 'next/navigation';
+import { getRequestLocale } from '../../lib/i18n/locale';
+export default async function Page(){const locale=await getRequestLocale();redirect(`/${locale}/circuits`);}

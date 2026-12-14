@@ -1,11 +1,27 @@
-# Déploiement Vercel
+# Deployment
 
-- Node.js 20 ou supérieur.
-- Installation: `npm install`.
-- Validation: `npm run validate`.
-- Construction: `npm run build`.
-- Commande: `next build`; Vercel détecte le framework Next.js.
-- Domaine: renseigner le domaine OTSM définitif dans les métadonnées et la configuration de sitemap avant diffusion.
-- Les données sont intégrées à la construction depuis JSON. Aucun service avec secret, base de données ou stockage mutable n'est requis.
-- Après déploiement: contrôler navigation mobile, recherche, fiches, langue, favoris, liens externes, canonical et sitemap.
-- Créer un QR SVG/PNG uniquement quand le domaine public est attribué et stable; le domaine provisoire `.example` n'est pas un domaine de diffusion.
+## Required project values
+
+Set these in local `.env.local` and in Vercel Project Settings for each environment:
+
+- `NEXT_PUBLIC_SITE_URL`
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+- `SUPABASE_SECRET_KEY` (server-only, required for invitations)
+
+Use different Supabase projects and keys for preview/staging and production. Never add real values to `.env.example` or commit a local environment file.
+
+## First deployment
+
+1. Apply `supabase/migrations/202612130001_initial_cms.sql` to the target project.
+2. Create and promote the first super administrator as described in `DATABASE-SCHEMA.md`.
+3. Configure all Vercel environment values and deploy.
+4. Run `python scripts/import_catalog_to_supabase.py` from a trusted local environment to move source records and authorized images.
+5. Sign in to the CMS and review the imported content before promotion.
+6. Check `/`, `/fr/`, `/en/`, all directories, detail routes, `/admin/login`, `sitemap.xml` and the deployment URL.
+
+The migration script does not run as part of Vercel build. No runtime code writes to Vercel's filesystem.
+
+## Ongoing changes
+
+Database migrations are versioned under `supabase/migrations`. Content edits happen through the CMS and become visible after on-demand route revalidation or the next uncached request. Back up PostgreSQL and Storage independently. Store recovery evidence outside Git.

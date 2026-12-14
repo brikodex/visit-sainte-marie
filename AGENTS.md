@@ -2,52 +2,41 @@
 
 ## Product and design authority
 
-- Follow the approved functional scope in the supplied Visit Sainte-Marie PRD and this repository's verified data.
-- `DESIGN.md` is the visual source of truth. `docs/DESIGN-SYSTEM.md` maps the rules to the implementation.
-- Use the local Unslop skill for prose review when drafting or editing editorial text. Preserve source facts, proper names, quotes and OTSM copy unless a factual correction is supported.
-- Treat Awesome DESIGN.md as a documentation/design-principles reference; do not copy another brand identity.
+- Follow `PRD.md`, verified OTSM source content and this repository's review state.
+- `DESIGN.md` is the visual source of truth. Keep the Premium Island Escape palette, Cormorant Garamond and Manrope.
+- Keep the QR landing concise and category-first. Do not add informational sections that obstruct the directory.
+- Preserve factual copy, proper names, citations and image metadata. Do not invent listings or practical facts.
 
 ## Architecture
 
-- Next.js App Router, React, TypeScript, Tailwind CSS 4 and Lucide React.
-- Route modules under `app/`; shared visitor UI in `components/`; shared data and helpers in `lib/`; versioned content in `data/`.
-- Keep server route modules server-side for metadata, static params and not-found decisions. Interactive browser behavior belongs in focused client components.
-- The current project is smaller than the V3 target. Add a route only when its data and product behavior can be supplied honestly; do not generate empty pages to mimic completeness.
+- Next.js App Router, React, strict TypeScript, Tailwind CSS 4, Supabase PostgreSQL/Auth/Storage and Vercel.
+- Public route modules remain server components for data, metadata and not-found decisions. Browser behavior belongs in focused client components.
+- Public data comes from Supabase and must be published with approved translations. Do not use the JSON migration catalogue as production fallback.
+- Mutations go through validated server actions or scoped authenticated Supabase requests. RLS is part of the authorization boundary.
 
-## Catalogue and migration data
+## Catalogue and media
 
-- `data/catalog.json` is the current rendered unified catalogue; supporting domain JSON and migration reports preserve source work.
-- Keep stable IDs/slugs, source URL, collection date, review status and image rights metadata.
-- A visitor-facing listing must be `published` and editorially verified. Keep `to_review` records out of routes, cards, search results, sitemap and public JSON responses.
-- Never infer missing contacts, coordinates, dates, hours, duration, price or availability. Do not publish an image whose rights are not `authorized`.
-- Keep migration evidence and missing-data reports factual. Do not claim complete source-site coverage when a crawl was partial.
-- Use `npm run validate` after data-schema changes.
+- Keep stable slugs, sources, review state and image-rights metadata.
+- Never infer contacts, coordinates, dates, hours, duration, price, availability, or image rights.
+- Do not publish media until a publisher confirms reuse authorization, source and useful alt text.
+- Keep the source inventory and migration report explicit about partial coverage.
 
 ## Code conventions
 
-- TypeScript strict mode. Avoid `any`, implicit coercion for route/data contracts, and client-side duplication of catalogue rules.
-- Use semantic HTML, stable keys, explicit accessible names and `:focus-visible` styling.
-- Keep links for navigation and buttons for actions. External links use safe `rel` attributes when opened in another tab.
-- Use CSS tokens in `app/globals.css`; document justified additions in `DESIGN.md`.
-- Follow `DESIGN.md` for breakpoints, 44px touch targets, reduced motion and responsive layouts.
-- Use Lucide icons. Never use emoji as interface elements.
+- TypeScript strict; avoid `any`, unsafe HTML rendering and duplicated publication rules.
+- Use semantic HTML, keyboard focus, explicit accessible names, 44px touch targets and reduced-motion behavior.
+- Use links for navigation and buttons for actions. Use Lucide icons; no emoji UI.
+- Keep color and typography changes in the design tokens and document them in `DESIGN.md`.
 
-## Validation and checks
+## Validation
 
-- Available project commands: `npm run validate`, `npm run build`, `npm run dev`, `npm run collect`.
-- Run validation/build only when requested or when needed to substantiate a reported fix; state any environment limitations accurately.
-- Before considering a UI page complete, inspect it at desktop and mobile widths and review keyboard/focus and reduced-motion behavior.
-- Do not state Lighthouse, accessibility, image rights, source completeness or deployment success without direct evidence.
+- Run `npm run lint`, `npm run validate` after schema/data changes, and `npm run build` when needed to verify delivery.
+- Inspect phone and desktop layouts, keyboard use and reduced motion before declaring UI completion.
+- Report environment limitations, failed checks, database migration status and actual deployment status accurately.
 
-## SEO and privacy
+## Security and deployment
 
-- Index only published, verified content. Preserve canonical URLs, sitemap and robots consistency.
-- Do not expose internal imported records through static pages or metadata.
-- No visitor account or unnecessary personal data in V1. Favourites and locale remain local.
-- Do not add secrets to client bundles or write to Vercel's ephemeral filesystem.
-
-## Deployment
-
-- Vercel detects Next.js; do not override its build behavior without a concrete reason.
-- Keep production domain values centralized and replace `.example` only after the OTSM approves a stable domain.
-- For repository changes, report the actual commit and push result. Do not claim a Vercel deployment is live unless its deployment output or URL has been checked.
+- Never expose `SUPABASE_SECRET_KEY` or other secrets in browser code or Git.
+- Only published, translated, verified records belong in visitor routes and sitemap.
+- Vercel's filesystem is not a CMS. Use Supabase for persistent content and media.
+- Replace fallback domain values only with an approved stable domain. Never claim a deploy is live without checking it.
